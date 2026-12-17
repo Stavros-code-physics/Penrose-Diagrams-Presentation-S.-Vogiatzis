@@ -1,0 +1,10 @@
+# This file is used internally by FFMPEG.
+file 'file:/home/stavros/Desktop/UOC MASTERS COURSES/GR and Gravity/6 Penrose Diagrams/Penrose Diagrams Presentation S. Vogiatzis/media/videos/test_scene/480p15/partial_movie_files/MinkowskiPenrose/2118183852_1366306689_223132457.mp4'
+file 'file:/home/stavros/Desktop/UOC MASTERS COURSES/GR and Gravity/6 Penrose Diagrams/Penrose Diagrams Presentation S. Vogiatzis/media/videos/test_scene/480p15/partial_movie_files/MinkowskiPenrose/366519484_3938650543_1793684470.mp4'
+file 'file:/home/stavros/Desktop/UOC MASTERS COURSES/GR and Gravity/6 Penrose Diagrams/Penrose Diagrams Presentation S. Vogiatzis/media/videos/test_scene/480p15/partial_movie_files/MinkowskiPenrose/366519484_3568887674_4037695199.mp4'
+file 'file:/home/stavros/Desktop/UOC MASTERS COURSES/GR and Gravity/6 Penrose Diagrams/Penrose Diagrams Presentation S. Vogiatzis/media/videos/test_scene/480p15/partial_movie_files/MinkowskiPenrose/366519484_2930693439_4276301834.mp4'
+file 'file:/home/stavros/Desktop/UOC MASTERS COURSES/GR and Gravity/6 Penrose Diagrams/Penrose Diagrams Presentation S. Vogiatzis/media/videos/test_scene/480p15/partial_movie_files/MinkowskiPenrose/366519484_1049164257_953388093.mp4'
+file 'file:/home/stavros/Desktop/UOC MASTERS COURSES/GR and Gravity/6 Penrose Diagrams/Penrose Diagrams Presentation S. Vogiatzis/media/videos/test_scene/480p15/partial_movie_files/MinkowskiPenrose/366519484_4025166372_2370548934.mp4'
+file 'file:/home/stavros/Desktop/UOC MASTERS COURSES/GR and Gravity/6 Penrose Diagrams/Penrose Diagrams Presentation S. Vogiatzis/media/videos/test_scene/480p15/partial_movie_files/MinkowskiPenrose/366519484_893839040_2735075939.mp4'
+file 'file:/home/stavros/Desktop/UOC MASTERS COURSES/GR and Gravity/6 Penrose Diagrams/Penrose Diagrams Presentation S. Vogiatzis/media/videos/test_scene/480p15/partial_movie_files/MinkowskiPenrose/366519484_2610367110_4028645044.mp4'
+file 'file:/home/stavros/Desktop/UOC MASTERS COURSES/GR and Gravity/6 Penrose Diagrams/Penrose Diagrams Presentation S. Vogiatzis/media/videos/test_scene/480p15/partial_movie_files/MinkowskiPenrose/366519484_2645707024_4192839962.mp4'
