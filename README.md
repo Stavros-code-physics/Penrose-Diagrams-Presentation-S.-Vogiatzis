@@ -3,6 +3,8 @@
 A slide presentation built with [manim](https://www.manim.community/) and
 [manim-slides](https://manim-slides.eertmans.be/).
 
+The presentation can also be viewed by clicking the .html file. It will open in a new browser window.
+
 Run all commands from this folder.
 
 ## Render
